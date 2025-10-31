@@ -1,1 +1,2 @@
 # Organizing-Containers
+This C# program determines if it's possible to organize balls in containers so that each container holds only one type of ball. The `organizingContainers` function calculates the total capacity of each container and the total count of each ball type, then sorts and compares these arrays. If the sorted capacities match the sorted ball type counts, it returns "Possible"; otherwise, it returns "Impossible". The `Main` method reads multiple test cases, calls the function for each, and outputs the result.
